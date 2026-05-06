@@ -1,0 +1,11 @@
+# Normalizar saltos de línea: LF en repo, CRLF en Windows al checkout
+* text=auto eol=lf
+
+# Archivos binarios — no transformar
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.pdf  binary
+*.zip  binary
+*.ico  binary
